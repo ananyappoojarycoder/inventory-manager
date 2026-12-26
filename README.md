@@ -61,19 +61,8 @@ Browser (public/)  --JSON over HTTP-->  Express API (src/)  --SQL-->  PostgreSQL
 
 Item body: `{ "name", "sku", "category", "quantity", "price" }`
 
-### Design choices
-- Parameterised SQL and an allow-list of sort columns prevent SQL injection.
-- The interface inserts data with `textContent`, which prevents stored script injection.
-- Database constraints back up the API validation.
 
-### Limitations
-- There is no login, so anyone with the URL can change the data. Add authentication before storing real records.
 
-## Deploy (Neon database + Render hosting)
-1. Push this folder to a GitHub repository.
-2. At [neon.com](https://neon.com), create a free project and copy its connection string.
-3. At [render.com](https://render.com), choose **New > Blueprint** and select the repository.
-4. When asked for `DATABASE_URL`, paste the Neon connection string.
-5. Open the URL Render gives you and add it under **Live demo** above.
 
-A free Render service sleeps after 15 minutes without traffic, so the next visit takes about a minute.
+
+
