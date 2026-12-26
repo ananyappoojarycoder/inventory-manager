@@ -1,0 +1,19 @@
+{
+  "name": "inventory-manager",
+  "version": "1.0.0",
+  "description": "Full-stack CRUD inventory manager (Express, PostgreSQL, vanilla JS)",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --env-file=.env --watch src/server.js",
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  }
+}
